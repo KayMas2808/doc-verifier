@@ -8,7 +8,7 @@ services:
     environment:
       POSTGRES_DB: doc_verifier_db
       POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: your_secret_password # Use the same password as in application.properties
+      POSTGRES_PASSWORD: doc_verifier_db
     ports:
       - "5432:5432"
     volumes:
@@ -32,13 +32,13 @@ services:
       # Override the datasource URL to point to the docker container name 'db'
       SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/doc_verifier_db
       SPRING_DATASOURCE_USERNAME: postgres
-      SPRING_DATASOURCE_PASSWORD: your_secret_password # Match the password above
+      SPRING_DATASOURCE_PASSWORD: doc_verifier_db
       # Pass other environment variables
-      AWS_REGION: ${AWS_REGION}
-      AWS_S3_BUCKET_NAME: ${AWS_S3_BUCKET_NAME}
-      AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID}
-      AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY}
-      JWT_SECRET: ${JWT_SECRET}
+      AWS_REGION: 
+      AWS_S3_BUCKET_NAME: 
+      AWS_ACCESS_KEY_ID: 
+      AWS_SECRET_ACCESS_KEY: 
+      JWT_SECRET: 
 
 volumes:
   postgres_data:

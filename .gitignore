@@ -59,9 +59,9 @@ nbproject/private/
 # Maven Wrapper
 .mvn/wrapper/maven-wrapper.jar
 
-# Sensitive properties files - It's a good practice to not commit these.
 # Consider using environment variables for production.
-# application.properties
+application.properties
+src/main/resources/application.properties
 # application-*.properties
 
 # Operating System files
